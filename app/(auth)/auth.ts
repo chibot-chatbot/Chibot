@@ -37,6 +37,8 @@ export const {
   signOut,
 } = NextAuth({
   ...authConfig,
+  // This line connects your Vercel environment variable to the app
+  secret: process.env.AUTH_SECRET, 
   providers: [
     Credentials({
       credentials: {
